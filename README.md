@@ -3,7 +3,9 @@
 > **The simple, instant video & audio cutter built for gamers and everyone on Windows 11 & Windows 10.**  
 > Cut, trim, and share your gaming or any highlights with **zero lag, zero blur, and zero quality loss.**
 
-<img width="1920" height="1080" alt="show1" src="https://github.com/user-attachments/assets/94c826f3-eb68-49c3-b632-480aaa621e89" />
+
+https://github.com/user-attachments/assets/a1eea742-e539-44b1-b694-ab1cd1847125
+
 
 ---
 
@@ -127,6 +129,8 @@ When you mark an effect area with **`K`**, tap any number to apply that effect i
 ---
 
 ## ✨ ClipEdit Showcase
+
+<img width="1920" height="1080" alt="show1" src="https://github.com/user-attachments/assets/94c826f3-eb68-49c3-b632-480aaa621e89" />
 
 <img width="1920" height="1080" alt="show2" src="https://github.com/user-attachments/assets/4932efe9-9b52-4cd9-a038-419b9b74ab8c" />
 
