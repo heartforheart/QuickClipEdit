@@ -4,7 +4,9 @@
 > Cut, trim, and share your gaming or any highlights with **zero lag, zero blur, and zero quality loss.**
 
 
-https://github.com/user-attachments/assets/a1eea742-e539-44b1-b694-ab1cd1847125
+
+https://github.com/user-attachments/assets/2c2ee4b0-9974-4767-986e-3202777d8e52
+
 
 
 ---
